@@ -1,5 +1,5 @@
 context:
-  version: "0.20.7"
+  version: "0.20.8"
 
 package:
   name: google-cloud-discoveryengine
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/g/google-cloud-discoveryengine/google_cloud_discoveryengine-${{ version }}.tar.gz
-    sha256: 91d1a7d8e722b4530beb2b2c3c553b641c9b59edfd92e9e150a081344f26bfd8
+    sha256: 77cd0dccdd0b23b9a51d438e8ebca0eb0432a058e79d65eb93ce55f55c34d073
 
 build:
   number: 0
